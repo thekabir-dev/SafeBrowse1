@@ -1,0 +1,20 @@
+[
+    {
+        "timestamp": "2026-02-25 00:02:45",
+        "url": "abc",
+        "risk": "Medium Risk",
+        "reasons": [
+            "Invalid URL scheme",
+            "URL does not use HTTPS"
+        ]
+    },
+    {
+        "timestamp": "2026-02-25 00:03:11",
+        "url": "abc",
+        "risk": "Medium Risk",
+        "reasons": [
+            "Invalid URL scheme",
+            "URL does not use HTTPS"
+        ]
+    }
+]
